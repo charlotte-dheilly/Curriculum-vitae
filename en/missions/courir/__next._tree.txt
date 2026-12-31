@@ -1,4 +1,4 @@
-:HL["/Curriculum-vitae/_next/static/css/6ba9c5513e48a7d6.css","style"]
+:HL["/_next/static/css/6ba9c5513e48a7d6.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":{"n":"path","t":"oc","k":"en/missions/courir","s":["_not-found","_global-error"]},"h":131184,"c":"$Q2"}]]
 0:{"b":"5ZHv7JW5m49nXsdGgeEmU","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}
